@@ -5,7 +5,28 @@ React를 사용할 때 컴포넌트의 props에 children을 내려줄 때 childr
 
 ![img1 daumcdn](https://user-images.githubusercontent.com/79692272/210187712-1c39733c-9ae6-40a0-b111-2e45c092bfa8.png)
 
+- ReactElement
 
+```ts
+    interface ReactElement<P = any, T extends string | JSXElementConstructor<any> = string | JSXElementConstructor<any>> {
+        type: T;
+        props: P;
+        key: Key | null;
+    }
+
+```
+
+
+
+<br />
+
+- ReactNode
+
+<br />
+
+- JSX.Element
+
+<br />
 
 
 ```tsx
