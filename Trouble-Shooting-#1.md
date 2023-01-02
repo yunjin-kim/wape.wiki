@@ -14,7 +14,7 @@ type ReactNode = ReactElement | string | number | ReactFragment | ReactPortal | 
 
 ReactElement 타입과 다른 원시타입까지 포함하는 굉장히 넓은 타입이다. 제너릭을 통해 타입을 좁힐수는 없으나 extends로는 가능하다.
 
-<br/ >
+<br />
 
 - ReactElement
 
