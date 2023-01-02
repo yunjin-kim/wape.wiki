@@ -98,11 +98,11 @@ export default function App({Component, pageProps}: AppProps) {
 
 <br />
 
-1. React.ElementType 타입
+1. React.ComponentType 타입
 
 ```tsx
 interface AppProps {
-  Component: React.ElementType;
+  Component: React.ComponentType;
   pageProps: any;
 }
 
@@ -110,12 +110,18 @@ export default function App({Component, pageProps}: AppProps) {
   return <Component {...pageProps} />;
 }
 
-type ElementType<P = any> =
-    {
-        [K in keyof JSX.IntrinsicElements]: P extends JSX.IntrinsicElements[K] ? K : never
-    }[keyof JSX.IntrinsicElements] |
-    ComponentType<P>;
+type ComponentType<P = {}> = ComponentClass<P> | FunctionComponent<P>;
+
+interface FunctionComponent<P = {}> {
+    (props: P, context?: any): ReactElement<any, any> | null;
+    propTypes?: WeakValidationMap<P> | undefined;
+    contextTypes?: ValidationMap<any> | undefined;
+    defaultProps?: Partial<P> | undefined;
+    displayName?: string | undefined;
+}
 ```
+
+`FunctionComponent` 타입의 필드로 `ReactElement` 타입이 반환값인 함수 타입이 지정되어 있기 때문에 가능하다.
 
 2. 화살표 함수 
 
@@ -129,3 +135,18 @@ export default function App({Component, pageProps}: AppProps) {
   return <Component {...pageProps} />;
 }
 ```
+
+JSX 문법으로 작성된 UI 코드를 트랜스파일링하면 createElement 함수이기 때문에 화살표 함수를 통해 함수 타입을 만들어서 타입을 지정하는 것도 가능하다.
+
+<br />
+
+### 추가로 알아볼 것
+
+`(): void` 와 `() => void` 둘의 차이
+
+<br />
+
+
+### 참고
+
+[Stack overflow](https://stackoverflow.com/questions/58123398/when-to-use-jsx-element-vs-reactnode-vs-reactelement/59840095#59840095)
