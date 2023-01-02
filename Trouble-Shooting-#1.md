@@ -2,6 +2,7 @@ React를 사용할 때 컴포넌트의 props에 children을 내려줄 때 childr
 하지만 문제를 해결하다가 d.ts에 가서 작접 타입을 살펴보니 이런 집합관계가 맞는지가 의문이 생겼다. 
 
 ![img1 daumcdn](https://user-images.githubusercontent.com/79692272/210187712-1c39733c-9ae6-40a0-b111-2e45c092bfa8.png)
+
 (보통 블로그에 이렇게 첨부되어있고 나도 그냥 이렇게만 인지를 하고 사용했다.)
 
 
