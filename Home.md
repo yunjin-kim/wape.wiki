@@ -4,7 +4,7 @@
 
 ## 개발일지
 
-[캐러셀 구현하기](https://github.com/yunjin-kim/wape/wiki/%EC%BA%90%EB%9F%AC%EC%85%80-%EA%B5%AC%ED%98%84%ED%95%98%EA%B8%B0)
+- [캐러셀 구현하기](https://github.com/yunjin-kim/wape/wiki/%EC%BA%90%EB%9F%AC%EC%85%80-%EA%B5%AC%ED%98%84%ED%95%98%EA%B8%B0)
 
 <br />
 <br />
